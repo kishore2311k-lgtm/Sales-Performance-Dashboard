@@ -30,5 +30,5 @@ To understand sales performance, identify profitable categories and regions, and
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](Dashboard_Screenshot.png)
+![Dashboard Screenshot](Screenshot%202026-12-31%20111715.png)
 
