@@ -27,3 +27,7 @@ The dataset contains 600 sales records with details such as order date, region, 
 
 ## Project Objective
 To understand sales performance, identify profitable categories and regions, and analyse product-level sales trends.
+
+## Dashboard Preview
+
+![Sales Performance Dashboard](Dashboard_Screenshot.png)
